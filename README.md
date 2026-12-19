@@ -1,5 +1,7 @@
 # Aspect Ratio and Resolution Calculator
 
+[![CI](https://github.com/arghhub666/aspect-ratio-and-resolution-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/aspect-ratio-and-resolution-calculator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/aspect-ratio-and-resolution-calculator)
+
 A free AI-agent skill that works out exact video and image sizes
 before you export. It gives the aspect ratio of a resolution, finds
 the missing width or height for 9:16, 16:9, 1:1, or 4:5, and
@@ -28,3 +30,19 @@ from landscape footage, and the skill says so plainly.
 This calculates sizes; it does not edit or export media. Platform
 sizes are safe working values, and platforms change their limits,
 so check official help pages for hard maximums.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/aspect.py`
+- `references/platform-sizes.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/aspect-ratio-and-resolution-calculator
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
